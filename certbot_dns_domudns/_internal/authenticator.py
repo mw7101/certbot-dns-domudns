@@ -13,8 +13,8 @@ CREDENTIALS_TEMPLATE = """\
 # DomU DNS credentials
 # Obtain a Named API Key in the DomU DNS dashboard under Settings → API-Schlüssel
 
-certbot_dns_domudns:dns_domudns_url = http://192.168.100.x
-certbot_dns_domudns:dns_domudns_api_key = <named api key>
+dns_domudns_url = http://192.168.100.x
+dns_domudns_api_key = <named api key>
 """
 
 
