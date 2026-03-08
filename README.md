@@ -13,7 +13,7 @@ pip install certbot-dns-domudns
 Or from source:
 
 ```bash
-git clone gitlab.int.dbx943.de:python-programing/certbot-dns-domudns.git
+git clone git@gitlab.int.dbx943.de:python-programing/certbot-dns-domudns.git
 cd certbot-dns-domudns
 pip install .
 ```
