@@ -13,7 +13,7 @@ pip install certbot-dns-domudns
 Or from source:
 
 ```bash
-git clone git@gitlab.int.dbx943.de:python-programing/certbot-dns-domudns.git
+git clone https://github.com/mw7101/certbot-dns-domudns.git
 cd certbot-dns-domudns
 pip install .
 ```
@@ -26,8 +26,8 @@ Settings → Sicherheit → API-Schlüssel → + Neuer API-Schlüssel
 Then create `/etc/letsencrypt/domudns.ini`:
 
 ```ini
-certbot_dns_domudns:dns_domudns_url = http://192.168.100.151
-certbot_dns_domudns:dns_domudns_api_key = <named api key>
+dns_domudns_url = http://192.168.100.151
+dns_domudns_api_key = <named api key>
 ```
 
 ```bash

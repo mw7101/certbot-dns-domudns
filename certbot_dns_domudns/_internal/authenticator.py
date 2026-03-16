@@ -13,8 +13,8 @@ CREDENTIALS_TEMPLATE = """\
 # DomU DNS credentials
 # Obtain a Named API Key in the DomU DNS dashboard under Settings → API-Schlüssel
 
-dns_domudns_url = http://192.168.100.x
-dns_domudns_api_key = <named api key>
+dns_domudns_url = http://<your domudns url>
+dns_domudns_api_key = <your named api key>
 """
 
 
@@ -48,8 +48,8 @@ class DomUDNSAuthenticator(dns_common.DNSAuthenticator):
             "credentials",
             "DomU DNS credentials INI file",
             {
-                "url": "DomU DNS base URL (e.g. http://192.168.100.x)",
-                "api_key": "Named API key from the DomU DNS dashboard",
+                "url": "DomU DNS base URL (e.g. http://<your domudns url>)",
+                "api_key": "Named API key from the DomU DNS dashboard (e.g. <your named api key>)",
             },
         )
 
