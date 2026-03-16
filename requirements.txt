@@ -1,0 +1,2 @@
+certbot>=1.18.0
+requests>=2.25.0
