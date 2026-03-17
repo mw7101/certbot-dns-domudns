@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "certbot-dns-domudns"
-version = "1.0.0"
+version = "1.0.1"
 description = "Certbot DNS-01 authenticator plugin for DomU DNS"
 readme = "README.md"
 license = { text = "MIT" }
